@@ -26,10 +26,8 @@ const blog = defineCollection({
         .optional(),
     })
     .superRefine((d, ctx) => {
+      // sub 를 비우면 카테고리 소개글 (예: Mini LLM 시리즈 소개)
       const subs = Object.keys(getSubs(d.category));
-      if (subs.length && !d.sub) {
-        ctx.addIssue({ code: 'custom', path: ['sub'], message: `'${d.category}' 는 sub 필요: ${subs.join(' | ')}` });
-      }
       if (d.sub && !subs.includes(d.sub)) {
         ctx.addIssue({ code: 'custom', path: ['sub'], message: `잘못된 sub '${d.sub}'. 가능: ${subs.join(' | ') || '없음'}` });
       }
