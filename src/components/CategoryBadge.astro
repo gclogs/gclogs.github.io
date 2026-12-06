@@ -1,0 +1,11 @@
+---
+import { CATEGORIES, getSubs, categoryPath, type CategoryKey } from '../consts';
+
+interface Props { category: CategoryKey; sub?: string; }
+const { category, sub } = Astro.props;
+const subInfo = sub ? getSubs(category)[sub] : undefined;
+---
+<span class="crumb">
+  <a href={categoryPath(category)} class={`badge cat-${category}`}>{CATEGORIES[category].label}</a>
+  {subInfo && <a href={categoryPath(category, sub)} class={`badge sub cat-${category}`}>{subInfo.label}</a>}
+</span>
