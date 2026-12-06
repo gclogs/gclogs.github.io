@@ -1,0 +1,32 @@
+---
+import Base from '../layouts/Base.astro';
+import PostCard from '../components/PostCard.astro';
+import CategoryGrid from '../components/CategoryGrid.astro';
+import { SITE_DESCRIPTION } from '../consts';
+import { getPosts } from '../utils';
+
+const posts = await getPosts();
+const recent = posts.slice(0, 6);
+---
+<Base>
+  <section class="hero">
+    <p class="hero-kicker">~/gclogs $ whoami</p>
+    <h1>웹 보안을 공부하고, 작은 LLM을 만들고, 배운 것을 기록합니다.</h1>
+    <p class="hero-desc">{SITE_DESCRIPTION}</p>
+    <div class="hero-links">
+      <a href="/blog/" class="btn">글 보러가기</a>
+      <a href="/about/" class="btn ghost">About / Portfolio</a>
+    </div>
+  </section>
+
+  <section>
+    <h2 class="section-title">Categories</h2>
+    <CategoryGrid />
+  </section>
+
+  <section>
+    <h2 class="section-title">Recent Posts</h2>
+    {recent.length ? recent.map((post) => <PostCard post={post} />) : <p class="empty">아직 글이 없어요.</p>}
+    {posts.length > recent.length && <a href="/blog/" class="more">전체 글 보기 -></a>}
+  </section>
+</Base>

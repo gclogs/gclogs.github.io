@@ -1,0 +1,66 @@
+---
+import Base from '../layouts/Base.astro';
+import { GITHUB_URL } from '../consts';
+
+// TODO: 본인 정보로 채우기
+const skills = {
+  Security: ['Web Hacking', 'Network Security', 'Cryptography', 'PQC'],
+  Dev: ['Python', 'TypeScript', 'Git'],
+  GameDev: ['Unity', 'C#'],
+};
+
+const projects = [
+  {
+    name: '프로젝트 이름',
+    period: '2026.01 - 2026.03',
+    desc: '무엇을 왜 만들었고, 내가 맡은 역할과 결과(수치)를 한두 줄로.',
+    stack: ['Python', 'Docker'],
+    link: GITHUB_URL,
+  },
+];
+
+const timeline = [
+  { date: '2026', text: '기술 블로그 시작' },
+];
+---
+<Base title="About" description="gclogs 소개와 포트폴리오">
+  <section class="hero">
+    <p class="hero-kicker">~/gclogs $ cat about.md</p>
+    <h1>안녕하세요, gclogs 입니다.</h1>
+    <p class="hero-desc">
+      정보보안과 양자보안을 공부하고, 게임을 만듭니다.<br />
+      배운 것은 블로그에, 만든 것은 GitHub에 남깁니다.
+    </p>
+    <div class="hero-links">
+      <a href={GITHUB_URL} class="btn">GitHub</a>
+    </div>
+  </section>
+
+  <section>
+    <h2 class="section-title">Skills</h2>
+    <div class="skills">
+      {Object.entries(skills).map(([group, list]) => (
+        <div><strong>{group}</strong><div class="tags">{list.map((s) => <span>{s}</span>)}</div></div>
+      ))}
+    </div>
+  </section>
+
+  <section>
+    <h2 class="section-title">Projects</h2>
+    {projects.map((p) => (
+      <article class="post-card">
+        <div class="meta"><span>{p.period}</span></div>
+        <h3><a href={p.link}>{p.name}</a></h3>
+        <p>{p.desc}</p>
+        <div class="tags">{p.stack.map((s) => <span>{s}</span>)}</div>
+      </article>
+    ))}
+  </section>
+
+  <section>
+    <h2 class="section-title">Timeline</h2>
+    <ul class="timeline">
+      {timeline.map((t) => <li><time>{t.date}</time> {t.text}</li>)}
+    </ul>
+  </section>
+</Base>
