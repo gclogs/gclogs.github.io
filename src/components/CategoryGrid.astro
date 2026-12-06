@@ -1,0 +1,26 @@
+---
+import { CATEGORIES, CATEGORY_KEYS, getSubs, categoryPath } from '../consts';
+import { getPosts } from '../utils';
+
+const posts = await getPosts();
+const count = (c: string, s?: string) =>
+  posts.filter((p) => p.data.category === c && (!s || p.data.sub === s)).length;
+---
+<div class="cat-grid">
+  {CATEGORY_KEYS.map((c) => (
+    <div class={`cat-card cat-${c}`}>
+      <a href={categoryPath(c)} class="cat-head">
+        <strong>{CATEGORIES[c].label}</strong>
+        <em>{count(c)}</em>
+      </a>
+      <span>{CATEGORIES[c].desc}</span>
+      {Object.keys(getSubs(c)).length > 0 && (
+        <ul class="sub-list">
+          {Object.entries(getSubs(c)).map(([s, info]) => (
+            <li><a href={categoryPath(c, s)}>{info.label}</a> <em>{count(c, s)}</em></li>
+          ))}
+        </ul>
+      )}
+    </div>
+  ))}
+</div>

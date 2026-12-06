@@ -1,0 +1,27 @@
+---
+import Base from '../../../layouts/Base.astro';
+import PostCard from '../../../components/PostCard.astro';
+import { CATEGORIES, CATEGORY_KEYS, getSubs, categoryPath, type CategoryKey } from '../../../consts';
+import { getPosts } from '../../../utils';
+
+export function getStaticPaths() {
+  return CATEGORY_KEYS.flatMap((category) =>
+    Object.keys(getSubs(category)).map((sub) => ({ params: { category, sub } })),
+  );
+}
+
+const category = Astro.params.category as CategoryKey;
+const sub = Astro.params.sub!;
+const subs = Object.entries(getSubs(category));
+const info = getSubs(category)[sub];
+const posts = (await getPosts()).filter((p) => p.data.category === category && p.data.sub === sub);
+---
+<Base title={`${CATEGORIES[category].label} / ${info.label}`} description={info.desc}>
+  <h1 class="page-title">{CATEGORIES[category].label} <small>/ {info.label} · {posts.length}</small></h1>
+  <p class="page-desc">{info.desc}</p>
+  <div class="sub-tabs">
+    <a href={categoryPath(category)}>전체</a>
+    {subs.map(([s, si]) => <a href={categoryPath(category, s)} class:list={{ active: s === sub }}>{si.label}</a>)}
+  </div>
+  {posts.length ? posts.map((post) => <PostCard post={post} />) : <p class="empty">아직 글이 없어요.</p>}
+</Base>

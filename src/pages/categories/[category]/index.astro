@@ -1,0 +1,26 @@
+---
+import Base from '../../../layouts/Base.astro';
+import PostCard from '../../../components/PostCard.astro';
+import { CATEGORIES, CATEGORY_KEYS, getSubs, categoryPath, type CategoryKey } from '../../../consts';
+import { getPosts } from '../../../utils';
+
+export function getStaticPaths() {
+  return CATEGORY_KEYS.map((category) => ({ params: { category } }));
+}
+
+const category = Astro.params.category as CategoryKey;
+const info = CATEGORIES[category];
+const subs = Object.entries(getSubs(category));
+const posts = (await getPosts()).filter((p) => p.data.category === category);
+---
+<Base title={info.label} description={info.desc}>
+  <h1 class="page-title">{info.label} <small>{posts.length}</small></h1>
+  <p class="page-desc">{info.desc}</p>
+  {subs.length > 0 && (
+    <div class="sub-tabs">
+      <a href={categoryPath(category)} class="active">전체</a>
+      {subs.map(([s, si]) => <a href={categoryPath(category, s)}>{si.label}</a>)}
+    </div>
+  )}
+  {posts.length ? posts.map((post) => <PostCard post={post} />) : <p class="empty">아직 글이 없어요.</p>}
+</Base>
