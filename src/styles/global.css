@@ -125,6 +125,28 @@ nav a.active, nav a:hover { color: var(--fg); text-decoration: none; }
 .prose code { font-family: var(--mono); font-size: .88em; }
 .prose :not(pre) > code { background: var(--code-bg); padding: .15em .4em; border-radius: 5px; border: 1px solid var(--border); }
 .prose pre { padding: 1rem 1.1rem; border-radius: 10px; border: 1px solid var(--border); overflow-x: auto; font-size: .88rem; line-height: 1.6; }
+/* Obsidian 콜아웃, 형광펜 */
+.prose .callout { --c: 8, 109, 221; margin: 1.25rem 0; padding: .75rem 1rem; border-left: 4px solid rgb(var(--c)); background: rgba(var(--c), .08); border-radius: 0 8px 8px 0; }
+.prose .callout-title { display: flex; align-items: center; gap: .45rem; font-weight: 700; color: rgb(var(--c)); }
+.prose summary.callout-title { cursor: pointer; list-style: none; }
+.prose summary.callout-title::-webkit-details-marker { display: none; }
+.prose summary.callout-title::after { content: ''; margin-left: auto; width: .5em; height: .5em; border: solid currentColor; border-width: 0 2px 2px 0; transform: rotate(-45deg); transition: transform .15s; }
+.prose details.callout[open] > summary.callout-title::after { transform: rotate(45deg); }
+.prose .callout-icon { display: inline-flex; flex-shrink: 0; }
+.prose .callout-icon svg { width: 1.1em; height: 1.1em; fill: none; stroke: currentColor; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; }
+.prose .callout-content { margin-top: .4rem; }
+.prose .callout-content > :first-child { margin-top: 0; }
+.prose .callout-content > :last-child { margin-bottom: 0; }
+.prose .callout-content p { margin: .3rem 0; }
+.prose .callout[data-callout='abstract'], .prose .callout[data-callout='tip'] { --c: 0, 168, 166; }
+.prose .callout[data-callout='success'] { --c: 8, 165, 70; }
+.prose .callout[data-callout='question'], .prose .callout[data-callout='warning'] { --c: 222, 110, 0; }
+.prose .callout[data-callout='failure'], .prose .callout[data-callout='danger'], .prose .callout[data-callout='bug'] { --c: 233, 49, 71; }
+.prose .callout[data-callout='example'] { --c: 120, 82, 238; }
+.prose .callout[data-callout='quote'] { --c: 140, 140, 140; }
+.prose mark { background: rgba(255, 208, 0, .4); color: inherit; padding: 0 .15em; border-radius: 3px; }
+[data-theme='dark'] .prose mark { background: rgba(255, 208, 0, .25); }
+
 [data-theme='dark'] .astro-code, [data-theme='dark'] .astro-code span { color: var(--shiki-dark) !important; background-color: var(--shiki-dark-bg) !important; }
 
 /* about */
