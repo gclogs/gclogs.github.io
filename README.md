@@ -13,7 +13,8 @@ npm run dev     # http://localhost:4321
 
 | category | sub | 폴더 | 내용 |
 | --- | --- | --- | --- |
-| `web-security` | `dreamhack` | `web-security/dreamhack/` | 드림핵 개념 정리 |
+| `web-security` | `concept` | `web-security/concept/` | 해킹에 필요한 개념 정리 |
+| `web-security` | `wargame` | `web-security/wargame/` | 드림핵 등 워게임 풀이 |
 | `web-security` | `portswigger` | `web-security/portswigger/` | PortSwigger Lab 풀이 |
 | `mini-llm` | `concept` | `mini-llm/concept/` | 사용한 개념 |
 | `mini-llm` | `math` | `mini-llm/math/` | 수학적 유도 |

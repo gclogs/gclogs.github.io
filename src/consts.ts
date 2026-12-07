@@ -9,9 +9,10 @@ type Category = { label: string; desc: string; subs?: Record<string, Sub> };
 export const CATEGORIES = {
   'web-security': {
     label: '웹 보안',
-    desc: '드림핵으로 개념을 잡고, PortSwigger로 직접 공격해 보기',
+    desc: '개념을 잡고, 워게임과 PortSwigger로 직접 공격해 보기',
     subs: {
-      dreamhack: { label: '개념 (Dreamhack)', desc: '드림핵 강의로 공부한 웹 보안 개념 정리' },
+      concept: { label: '개념', desc: '해킹에 필요한 컴퓨터과학과 웹 보안 개념 정리' },
+      wargame: { label: '워게임', desc: '드림핵 등 워게임 문제 풀이' },
       portswigger: { label: '실습 (PortSwigger)', desc: 'Web Security Academy Lab 모의해킹 풀이' },
     },
   },

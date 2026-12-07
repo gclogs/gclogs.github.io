@@ -3,7 +3,7 @@ title: "[개념] 쿠키와 세션"
 description: 한 줄 요약
 pubDate: 2026-12-06
 category: web-security
-sub: dreamhack
+sub: concept
 tags: [cookie, session]
 source:
   name: "Dreamhack - 강의 이름"
