@@ -26,7 +26,7 @@ npm run dev     # http://localhost:4321
 ## 새 글 쓰기
 
 1. `templates/` 에서 맞는 템플릿을 `src/content/blog/<폴더>/<영문-슬러그>.md` 로 복사
-2. frontmatter 수정 후 본문 작성
+2. frontmatter 수정 후 본문 작성. 블로그에 보이는 제목은 파일 이름이 아니라 `title` (한글로 쓰기)
 3. `draft: true` 면 로컬에서만 보임. 공개할 때 지우기
 4. `git push` 하면 자동 배포
 
