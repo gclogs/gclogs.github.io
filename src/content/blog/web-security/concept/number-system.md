@@ -5,7 +5,6 @@ pubDate: 2026-12-06
 category: web-security
 sub: concept
 tags: [number-system, binary, hex]
-draft: true
 ---
 
 ## 한 줄 요약

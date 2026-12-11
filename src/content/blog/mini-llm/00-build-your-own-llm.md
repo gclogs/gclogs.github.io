@@ -4,7 +4,6 @@ description: PyTorch로 GPT 구조의 작은 언어모델을 처음부터 만들
 pubDate: 2026-12-06
 category: mini-llm
 tags: [pytorch, gpt, llm]
-draft: true
 ---
 
 PyTorch로 GPT 구조의 작언 언어모델을 처음부터 만들면서 파이썬 심화 및 ML/LLM의 원리를 함께 공부하여 실무까지 실력을 키울 수 있도록 하는 것이 목표입니다.

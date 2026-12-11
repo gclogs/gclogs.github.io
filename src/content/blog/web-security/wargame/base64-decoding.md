@@ -8,7 +8,6 @@ tags: [base64, encoding, wargame]
 source:
   name: "Dreamhack 워게임 - Base64 디코딩"
   url: https://dreamhack.io/wargame/challenges/3137
-draft: true
 ---
 
 드림핵 워게임에서 가장 기초적인 문제 중 하나로, Base64[^base64]로 인코딩된 문자열을 디코딩해서 플래그를 찾으면 해결되는 문제이다.
