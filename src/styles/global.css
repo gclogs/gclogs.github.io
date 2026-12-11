@@ -90,7 +90,6 @@ nav a.active, nav a:hover { color: var(--fg); text-decoration: none; }
 .meta { display: flex; align-items: center; gap: .6rem; font-size: .85rem; color: var(--muted); flex-wrap: wrap; }
 .badge { font-size: .75rem; font-weight: 600; padding: .1rem .55rem; border-radius: 999px; color: var(--c, var(--accent)); border: 1px solid var(--c, var(--accent)); }
 .badge:hover { text-decoration: none; }
-.badge.draft { --c: var(--muted); }
 .tags { display: flex; flex-wrap: wrap; gap: .4rem; font-size: .8rem; }
 .tags a, .tags span { color: var(--muted); background: var(--code-bg); padding: .1rem .5rem; border-radius: 6px; }
 .tag-cloud { display: flex; flex-wrap: wrap; gap: .6rem; }

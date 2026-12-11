@@ -13,7 +13,6 @@ const blog = defineCollection({
       category: z.enum(CATEGORY_KEYS),
       sub: z.string().optional(),
       tags: z.array(z.string()).default([]),
-      draft: z.boolean().default(false),
       // 참고한 강의나 문서 (드림핵 강의, 논문 등)
       source: z.object({ name: z.string(), url: z.string().url() }).optional(),
       // PortSwigger Lab 정보

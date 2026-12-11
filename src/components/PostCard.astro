@@ -6,14 +6,13 @@ import { formatDate } from '../utils';
 
 interface Props { post: CollectionEntry<'blog'>; }
 const { post } = Astro.props;
-const { title, description, pubDate, category, sub, tags, draft, lab } = post.data;
+const { title, description, pubDate, category, sub, tags, lab } = post.data;
 ---
 <article class="post-card">
   <div class="meta">
     <CategoryBadge category={category} sub={sub} />
     {lab && <span class={`level lv-${lab.level}`}>{LAB_LEVELS[lab.level]}</span>}
     <time datetime={pubDate.toISOString()}>{formatDate(pubDate)}</time>
-    {draft && <span class="badge draft">DRAFT</span>}
   </div>
   <h3><a href={`/blog/${post.id}/`}>{title}</a></h3>
   <p>{description}</p>
