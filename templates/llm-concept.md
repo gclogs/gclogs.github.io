@@ -5,7 +5,6 @@ pubDate: 2026-12-06
 category: mini-llm
 sub: concept
 tags: [transformer, attention]
-draft: true
 ---
 
 ## 어떤 문제를 풀려고 썼나

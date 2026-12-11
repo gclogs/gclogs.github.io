@@ -5,7 +5,6 @@ pubDate: 2026-12-06
 category: mini-llm
 sub: math
 tags: [attention, softmax, linear-algebra]
-draft: true
 ---
 
 ## 표기법

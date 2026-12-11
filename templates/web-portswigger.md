@@ -9,7 +9,6 @@ lab:
   name: Lab 이름 그대로
   level: apprentice # apprentice | practitioner | expert
   url: https://portswigger.net/web-security/
-draft: true
 ---
 
 ## Lab 목표

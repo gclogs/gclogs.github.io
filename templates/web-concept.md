@@ -8,7 +8,6 @@ tags: [cookie, session]
 source:
   name: "Dreamhack - 강의 이름"
   url: https://dreamhack.io/lecture/
-draft: true
 ---
 
 ## 한 줄 요약
