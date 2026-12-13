@@ -1,7 +1,7 @@
 ---
 title: CTF란?
 description: CTF가 무엇이고 워게임과 어떻게 다른지, 어떻게 준비하면 좋은지 비유로 정리한다
-pubDate: 2026-12-06
+pubDate: 2026-12-07
 category: web-security
 sub: concept
 tags: [ctf, wargame]
@@ -108,6 +108,9 @@ flag{th1s_1s_4_s4mpl3_fl4g}
 - 가장 흔한 형식은 분야별 문제를 고르는 Jeopardy입니다.
 - 워게임 -> 작은 CTF -> writeup 복기 순서로 실력을 쌓는 것을 추천합니다.
 
-## 관련 글
+## 이어서 읽기
 
-- [컴퓨터과학이란?](computer-science.md)
+이 글은 [웹 보안 개념 따라가기](guide.md)의 6번째 글입니다.
+
+- 이전 글: [bit와 byte, 그리고 엔디안](bit-and-byte.md)
+- 다음 단계: [워게임: Base64 디코딩하기](base64-decoding.md)

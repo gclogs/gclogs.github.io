@@ -1,7 +1,7 @@
 ---
 title: bit와 byte, 그리고 엔디안
 description: 데이터의 가장 작은 단위인 bit와 byte, MSB와 LSB, 부호 비트, 바이트 오더링을 비유와 실무 예시로 정리한다
-pubDate: 2026-12-06
+pubDate: 2026-12-08
 category: web-security
 sub: concept
 tags: [bit, byte, endian]
@@ -192,7 +192,9 @@ pwntools를 쓴다면 `p32()`, `u32()`(64비트는 `p64()`, `u64()`)가 같은 �
 - signed 데이터는 MSB를 부호로 쓰고, 범위를 넘으면 값이 한 바퀴 돌아 정수 오버플로우가 생깁니다.
 - 엔디안은 여러 byte를 메모리에 놓는 순서이고, 실습 환경 대부분은 리틀 엔디안입니다.
 
-## 관련 글
+## 이어서 읽기
 
-- [진법: 2진수, 10진수, 16진수](number-system.md)
-- [컴퓨터과학이란?](computer-science.md)
+이 글은 [웹 보안 개념 따라가기](guide.md)의 5번째 글입니다.
+
+- 이전 글: [진법: 2진수, 10진수, 16진수](number-system.md)
+- 다음 글: [CTF란?](ctf.md)

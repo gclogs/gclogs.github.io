@@ -1,7 +1,7 @@
 ---
 title: "진법: 2진수, 10진수, 16진수"
 description: 컴퓨터가 수를 표현하는 방법인 2진법, 10진법, 16진법을 비유와 실무 예시로 정리한다
-pubDate: 2026-12-06
+pubDate: 2026-12-09
 category: web-security
 sub: concept
 tags: [number-system, binary, hex]
@@ -233,10 +233,12 @@ EC 95 88 EB 85 95 ED 95 98 EC 84 B8 EC 9A 94
 - 1바이트는 16진수 두 자리입니다.
 - XOR은 두 번 하면 원래대로 돌아오는 성질 때문에 해킹 문제에 자주 등장합니다.
 
-## 관련 글
+## 이어서 읽기
 
-- [컴퓨터과학이란?](computer-science.md)
-- [bit와 byte, 그리고 엔디안](bit-and-byte.md)
+이 글은 [웹 보안 개념 따라가기](guide.md)의 4번째 글입니다.
+
+- 이전 글: [셸과 기초 명령어](shell.md)
+- 다음 글: [bit와 byte, 그리고 엔디안](bit-and-byte.md)
 
 ## 참고자료
 
