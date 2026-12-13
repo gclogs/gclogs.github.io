@@ -80,11 +80,12 @@ tags: [virtual-machine, vm, linux]
 | 윈도우 | VirtualBox | 오래되고 자료가 많은 무료 프로그램 |
 | 윈도우 | WSL2 | 윈도우에 들어 있는 기능이라 가볍고 빠름 |
 
-각 프로그램으로 리눅스 환경을 만드는 방법은 다음 글에서 하나씩 다룹니다.
+각 프로그램으로 리눅스 환경을 만드는 방법은 하이퍼링크를 걸어두겠습니다.
+제가 직접 설명하는 것보다 글을 보거나 동영상을 보고 따라하는 편이 더욱 쉽습니다.
 
-- Apple Silicon 맥에서 UTM으로 리눅스 환경 만들기
-- 윈도우에서 VirtualBox로 리눅스 환경 만들기
-- 윈도우에서 WSL2로 리눅스 환경 만들기
+- [Apple Silicon 맥에서 UTM으로 리눅스 환경 만들기](https://docs.getutm.app/guides/ubuntu/) (UTM 공식 문서, 영어)
+- [윈도우에서 VirtualBox로 리눅스 환경 만들기](https://ubuntu.com/tutorials/how-to-run-ubuntu-desktop-on-a-virtual-machine-using-virtualbox) (Ubuntu 공식 튜토리얼, 영어)
+- [윈도우에서 WSL2로 리눅스 환경 만들기](https://learn.microsoft.com/ko-kr/windows/wsl/install) (Microsoft 공식 문서, 한국어)
 
 ## 정리
 
